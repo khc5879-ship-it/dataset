@@ -1,0 +1,4 @@
+PyYAML>=6.0.1
+
+# For exe build only (install on dev machine):
+# pip install pyinstaller

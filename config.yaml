@@ -1,0 +1,25 @@
+# 나스닥 선물 틱 수집 설정
+# 최대 5개 종목 (리스트 형태)
+symbols:
+  - NQ
+  - MNQ
+  - ES
+  - YM
+  - RTY
+
+# CSV 저장 경로 (프로젝트 루트 기준 상대 경로)
+data_dir: data
+
+# 보관 기간 (일). 이 기간을 초과한 CSV는 자동 삭제
+retention_days: 7
+
+# GitHub 자동 업데이트 설정
+update:
+  enabled: true
+  # 원격 저장소 URL (배포 시 본인 저장소로 변경)
+  repo_url: https://github.com/YOUR_USERNAME/nasdaq-tick-collector.git
+  # 업데이트 확인 주기 (초). 0이면 시작 시 1회만 확인
+  check_interval_sec: 3600
+
+# 더미 모드 (true: 테스트용 가짜 틱, false: 실제 API 연동)
+use_dummy_feed: true
